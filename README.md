@@ -82,5 +82,4 @@ Pull requests are welcome! If you’d like to add features or fix bugs, feel fre
 
 ---
 
-## 📜 License
-This project is open source under the **MIT License**.  
+
